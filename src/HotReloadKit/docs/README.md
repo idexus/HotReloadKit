@@ -1,6 +1,6 @@
 # HotReloadKit
 
-Hot Reload Kit for VS2022 for Mac and Windows
+Hot Reload Kit for VS Code
 
 # Disclaimer
 
