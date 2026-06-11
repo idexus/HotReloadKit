@@ -1,6 +1,6 @@
 # HotReloadKit
 
-HotReloadKit is an extension tailored for C# .NET Core projects, delivering efficient hot reloading capabilities. Compatible with Visual Studio Code and Visual Studio 2022 for Mac and Windows, as well as .NET MAUI projects, it's a crucial tool utilized by Sharp.UI, a library simplifying .NET MAUI development with fluent methods solely in C# code.
+HotReloadKit is an extension tailored for C# .NET Core projects, delivering efficient hot reloading capabilities. Compatible with Visual Studio Code, as well as .NET MAUI projects, it's a crucial tool utilized by Sharp.UI, a library simplifying .NET MAUI development with fluent methods solely in C# code.
 
 - [Sharp.UI GitHub Repository](https://github.com/idexus/Sharp.UI)
 
@@ -33,14 +33,6 @@ class Program
 # VS extensions
 
 - [vsix package for VS Code](https://github.com/idexus/HotReloadKit/releases)
-- [vsix package for VS2022 for Windows](https://github.com/idexus/HotReloadKit/releases)
-- [mpack package for VS2022 for Mac](https://github.com/idexus/HotReloadKit/releases)
-
-# Nuget package
-
-Add it to your project
-
-- [https://www.nuget.org/packages/HotReloadKit](https://www.nuget.org/packages/HotReloadKit)
 
 # Disclaimer
 
